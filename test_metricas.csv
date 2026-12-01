@@ -1,0 +1,17 @@
+,value,ci_low,ci_high
+%breasts_green,6.7442,4.5346,9.3246
+%breasts_red,21.8605,17.9423,26.1574
+%cancers_below_T_GREEN,2.0,0.0,6.9767
+%cancers_green,2.0,0.0,6.9767
+%cancers_red,48.0,33.9278,61.7723
+AUC,0.7299,0.6605,0.7957
+AUC_clinical,0.6996,0.6297,0.7668
+AUC_gain,0.0303,-0.0013,0.0605
+cancer_rate_green_%,3.4483,0.0,11.5385
+cancer_rate_red_%,25.5319,16.9995,34.9065
+cancer_rate_yellow_%,8.1433,5.0794,11.5991
+enrichment_red,2.1957,1.5837,2.8688
+p_AUC_gain_le_0,0.0295,,
+n_test_breasts,430.0,,
+n_test_cancers,50.0,,
+prevalence_test_%,11.6279,,

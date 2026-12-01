@@ -1,0 +1,8 @@
+{
+ "winner": "VOTING",
+ "configs": [
+  "LogReg_C0.1_l1r0.8|k15|n0.01",
+  "SVM_C0.1|k15|n0",
+  "LGBM_l15|k30|n0"
+ ]
+}

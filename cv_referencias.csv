@@ -1,0 +1,4 @@
+model,auc_mean,auc_sd
+clinical only (age + density),0.7051011425430026,0.046818143995806784
+radiomics only (winner setup),0.6081062212199024,0.03983235073906613
+winner (clinical + radiomics),0.7120067848037197,0.03784103300811471

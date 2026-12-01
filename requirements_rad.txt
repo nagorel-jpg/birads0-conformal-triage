@@ -1,0 +1,9 @@
+#python 3.9 (pyradiomics has no versions for newer python) - only for radiomic extraction
+pyradiomics==3.1.0
+numpy==1.26.4
+SimpleITK==2.5.3
+pandas==2.2.3
+scipy==1.13.1
+PyWavelets==1.6.0
+matplotlib==3.9.4
+ipykernel

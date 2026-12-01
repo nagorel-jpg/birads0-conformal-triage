@@ -1,0 +1,25 @@
+zone,rule,set,%breasts,%of_cancers,cancer_rate_%
+green,conformal 5% + disagreement,dev,2.2,1.5,8.1
+green,conformal 5% + disagreement,test,1.4,0.0,0.0
+green,conformal 5%,dev,4.3,2.0,5.4
+green,conformal 5%,test,3.0,0.0,0.0
+green,conformal 10% + disagreement,dev,8.2,2.5,3.6
+green,conformal 10% + disagreement,test,6.7,2.0,3.4
+green,conformal 10%,dev,16.3,6.0,4.3
+green,conformal 10%,test,16.3,2.0,1.4
+green,conformal 15% + disagreement,dev,13.3,4.0,3.5
+green,conformal 15% + disagreement,test,11.6,2.0,2.0
+green,conformal 15%,dev,26.5,10.5,4.6
+green,conformal 15%,test,26.7,6.0,2.6
+green,lowest 10%,dev,10.0,4.5,5.2
+red,highest 10%,dev,10.0,23.5,27.3
+green,lowest 10%,test,9.1,0.0,0.0
+red,highest 10%,test,11.2,28.0,29.2
+green,lowest 20%,dev,20.0,8.5,5.0
+red,highest 20%,dev,20.0,46.0,26.8
+green,lowest 20%,test,19.8,2.0,1.2
+red,highest 20%,test,21.9,48.0,25.5
+green,lowest 30%,dev,30.0,13.0,5.0
+red,highest 30%,dev,30.0,60.0,23.3
+green,lowest 30%,test,30.5,8.0,3.1
+red,highest 30%,test,30.7,62.0,23.5
