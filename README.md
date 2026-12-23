@@ -27,3 +27,7 @@ The whole-breast masks were produced with a fine-tuned SAM2-UNet: https://github
 ## Reproducibility
 
 `triage_test.ipynb` was run on two different computers (scikit-learn 1.7.2, LightGBM 4.6.0) and gave identical results.
+
+The feature ranking in `cross_validation.ipynb` combines four methods. Three of them (mRMR, L1 logistic regression, Boruta) were reproduced exactly on a second computer; the XGBoost-SHAP component can differ between machines, so the released `ranking_fold*.csv` files are the ones used for all downstream results. Starting from these files, `triage_test.ipynb` reproduces the reported results exactly.
+
+Radiomic features were extracted from two-dimensional images with `force2D` and `force2Ddimension: 0`. In this setting PyRadiomics treats each image row as a slice, so texture and wavelet features are computed along the horizontal direction, and the GLRLM features are identical to the GLSZM features (see the article, Section 2.3).
